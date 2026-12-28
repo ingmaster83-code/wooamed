@@ -3,7 +3,7 @@ SITE = "우아의료기기"
 DOMAIN = "wooamed.wooahouse.com"
 EMOJI = "🩺"
 SUBID = "med"
-NAVER_TOKEN = ""   # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
+NAVER_TOKEN = "f55995881e4472d875491022417a93170beffd13"   # 네이버 서치어드바이저 메타태그 값 — 사용자 발급 후 입력
 NAV = [("품목별", "/item/"), ("업체별", "/company/"), ("분류별", "/class/"), ("등급 안내", "/guide/")]
 RELATED = [("우아병원 병원 찾기", "https://wooahospital.wooahouse.com/"), ("병원·약국 찾기 야간진료", "https://hosppass.wooahouse.com/"),
            ("우아진료비 병원 비급여", "https://wooajinryo.wooahouse.com/"), ("이약뭐야 의약품 정보", "https://wooayak.wooahouse.com/"),
